@@ -1,211 +1,103 @@
-<!DOCTYPE html>
-<html lang="tr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bufferock Studio — PRISM | Destek &amp; Support</title>
-  <style>
-    :root {
-      --bg: #120d26;
-      --card: #1b153a;
-      --border: rgba(139, 115, 255, 0.35);
-      --text: #ece8ff;
-      --muted: #b3a8e6;
-      --accent: #3ce8ff;
-      --purple: #b65cff;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top, #23194d 0%, var(--bg) 65%);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 24px 16px 48px;
-    }
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 28px 24px;
-      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
-    }
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 16px;
-      margin-bottom: 20px;
-    }
-    h1 { margin: 0; font-size: 1.6rem; color: #fff; }
-    .meta { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
-    .lang-switch {
-      display: inline-flex;
-      gap: 6px;
-      background: #120d26;
-      padding: 4px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-    }
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      padding: 6px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      font-weight: 600;
-    }
-    .lang-btn.active {
-      background: linear-gradient(135deg, #7a3fd1, var(--purple));
-      color: #fff;
-    }
-    h2 { color: var(--accent); font-size: 1.15rem; margin-top: 24px; }
-    a { color: var(--accent); }
-    ul { padding-left: 20px; }
-    .card-box {
-      background: rgba(18, 13, 38, 0.72);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px 18px;
-      margin-top: 16px;
-    }
-    .pill-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 18px;
-    }
-    .cta-link {
-      display: inline-block;
-      padding: 10px 18px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, #7a3fd1, var(--purple));
-      color: #fff;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .cta-secondary {
-      display: inline-block;
-      padding: 10px 18px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: rgba(18, 13, 38, 0.85);
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .hidden { display: none; }
-    footer {
-      margin-top: 28px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-  </style>
-</head>
-<body>
-  <main class="container">
-    <header>
-      <div>
-        <h1>Bufferock Studio — PRISM</h1>
-        <div class="meta">Bundle / Package ID: <code>com.bufferockstudio.prism</code></div>
-      </div>
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
-        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
-      </div>
-    </header>
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bufferock Studio — Scalable Software, Interactive 3D &amp; Games</title>
+    <meta
+      name="description"
+      content="Bufferock Studio engineers custom enterprise software, scalable web and mobile applications, AI automation, and interactive 3D games."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://bufferockstudio.com/" />
+    <meta name="theme-color" content="#070A0F" />
 
-    <section id="content-tr">
-      <h2>PRISM: Optik Lazer &amp; Prizma Mantık Bulmacası</h2>
-      <p>
-        Işığı yönlendir, ana renkleri birleştir ve her kristali ateşle!
-        <strong>PRISM</strong>, 6×7 başlangıç tablolarından 30×30 dev arenalara uzanan 300 optik bulmaca, 14 özgün ışık mekaniği ve tamamen ücretsiz yapısıyla iOS ve Android için geliştirilmiş modern bir zeka oyunudur.
-      </p>
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bufferockstudio.com/" />
+    <meta property="og:site_name" content="Bufferock Studio" />
+    <meta property="og:title" content="Bufferock Studio — Scalable Software, Interactive 3D &amp; Games" />
+    <meta
+      property="og:description"
+      content="Bufferock Studio engineers custom enterprise software, scalable web and mobile applications, AI automation, and interactive 3D games."
+    />
+    <meta property="og:image" content="https://bufferockstudio.com/assets/logo-dark.jpg" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="tr_TR" />
 
-      <ul>
-        <li>300 özgün mantık bulmacası ve 14 farklı prizma/optik mekanik</li>
-        <li>Gerçek eklemeli renk karışımı (Mor, Turuncu, Yeşil, Beyaz)</li>
-        <li>Tamamen ücretsiz &amp; çevrimdışı oynanabilir yapı (uygulama içi satın alma yok)</li>
-        <li>Türkçe ve İngilizce tam dil desteği</li>
-      </ul>
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bufferock Studio — Scalable Software, Interactive 3D &amp; Games" />
+    <meta
+      name="twitter:description"
+      content="Custom enterprise software, web &amp; mobile applications, AI automation, and interactive 3D games."
+    />
+    <meta name="twitter:image" content="https://bufferockstudio.com/assets/logo-dark.jpg" />
 
-      <div class="card-box">
-        <h2 style="margin-top: 0;">Destek &amp; İletişim</h2>
-        <p style="margin-bottom: 8px;">
-          Hata bildirimi, geri bildirim, KVKK/GDPR talepleri veya destek için bize e-posta gönderebilirsiniz:
-        </p>
-        <p style="margin: 0;">
-          <strong>E-posta:</strong> <a href="mailto:support@bufferockstudio.com">support@bufferockstudio.com</a>
-        </p>
-      </div>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/assets/favicon.png" />
+    <link rel="apple-touch-icon" href="/assets/favicon.png" />
+    <link rel="preload" as="image" href="/assets/favicon.png" />
 
-      <div class="pill-row">
-        <a class="cta-link" href="privacy-policy.html">Gizlilik Politikası &amp; KVKK</a>
-        <a class="cta-secondary" href="app-ads.txt">app-ads.txt</a>
-      </div>
-    </section>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-    <section id="content-en" class="hidden">
-      <h2>PRISM: Neon Optical &amp; Prism Logic Puzzle</h2>
-      <p>
-        Bend the light, mix pure colors, and ignite every crystal!
-        <strong>PRISM</strong> is a 100% free optical logic puzzle game featuring 300 puzzles scaling from 6×7 starters to 30×30 mega arenas and 14 unique light mechanics.
-      </p>
-
-      <ul>
-        <li>300 optical logic puzzles across 30 chapters with 14 mechanics</li>
-        <li>True additive color mixing (Purple, Orange, Green, White)</li>
-        <li>100% free &amp; offline playable (zero in-app purchases or paywalls)</li>
-        <li>Full English and Turkish localization</li>
-      </ul>
-
-      <div class="card-box">
-        <h2 style="margin-top: 0;">Support &amp; Contact</h2>
-        <p style="margin-bottom: 8px;">
-          For bug reports, feedback, privacy inquiries, or player support, contact us at:
-        </p>
-        <p style="margin: 0;">
-          <strong>Email:</strong> <a href="mailto:support@bufferockstudio.com">support@bufferockstudio.com</a>
-        </p>
-      </div>
-
-      <div class="pill-row">
-        <a class="cta-link" href="privacy-policy.html">Privacy Policy</a>
-        <a class="cta-secondary" href="app-ads.txt">app-ads.txt</a>
-      </div>
-    </section>
-
-    <footer>
-      © 2026 Bufferock Studio — PRISM (com.bufferockstudio.prism)
-    </footer>
-  </main>
-
-  <script>
-    function setLang(lang) {
-      var tr = document.getElementById('content-tr');
-      var en = document.getElementById('content-en');
-      var bTr = document.getElementById('btn-tr');
-      var bEn = document.getElementById('btn-en');
-      if (lang === 'en') {
-        tr.classList.add('hidden');
-        en.classList.remove('hidden');
-        bTr.classList.remove('active');
-        bEn.classList.add('active');
-      } else {
-        en.classList.add('hidden');
-        tr.classList.remove('hidden');
-        bEn.classList.remove('active');
-        bTr.classList.add('active');
+    <!-- Structured Data (Google Search Console / Schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "Bufferock Studio",
+            "url": "https://bufferockstudio.com/",
+            "logo": "https://bufferockstudio.com/assets/logo-dark.jpg",
+            "email": "info@bufferockstudio.com",
+            "description": "Software engineering studio specializing in custom enterprise software, web and mobile applications, AI automation, and interactive 3D games."
+          },
+          {
+            "@type": "WebSite",
+            "name": "Bufferock Studio",
+            "url": "https://bufferockstudio.com/",
+            "inLanguage": ["en", "tr"]
+          }
+        ]
       }
-    }
-  </script>
-</body>
+    </script>
+    <script type="module" crossorigin src="/assets/index-kH3fXCrW.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/three-CTiinTRJ.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-hGDdZ57M.css">
+  </head>
+  <body class="bg-[#070A0F] text-slate-100 antialiased selection:bg-[#22E3D2]/25 selection:text-[#22E3D2]">
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width: 720px; margin: 48px auto; padding: 24px; font-family: sans-serif; color: #e2e8f0; background: #070a0f;">
+        <h1>Bufferock Studio — Scalable Software &amp; Digital Products</h1>
+        <p>We engineer custom enterprise software, web and mobile applications, AI automation, and interactive games.</p>
+        <h2>Solutions / Çözümler</h2>
+        <ul>
+          <li>Web &amp; Mobile Applications (React, TypeScript, iOS &amp; Android)</li>
+          <li>Custom Enterprise Software &amp; Backend (APIs, Cloud Infrastructure)</li>
+          <li>Game Development &amp; Interactive 3D (Unity, Unreal, Three.js / WebGL)</li>
+          <li>AI &amp; Automation Solutions (LLM Agents, Data Pipelines)</li>
+        </ul>
+        <h2>Approach / Yaklaşımımız</h2>
+        <p>Sustainable engineering aligned with business goals: architectural discipline, security, performance, and transparent delivery.</p>
+        <h2>Process / Çalışma Sürecimiz</h2>
+        <ol>
+          <li>Discovery &amp; Analysis</li>
+          <li>Architecture &amp; Design</li>
+          <li>Engineering &amp; QA</li>
+          <li>Launch &amp; Support</li>
+        </ol>
+        <h2>Contact / İletişim</h2>
+        <p>Email: <a href="mailto:info@bufferockstudio.com" style="color: #22e3d2;">info@bufferockstudio.com</a></p>
+      </main>
+    </noscript>
+  </body>
 </html>
