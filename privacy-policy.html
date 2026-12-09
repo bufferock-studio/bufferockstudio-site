@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRISM — Gizlilik Politikası & KVKK | Bufferock Studio</title>
+  <style>
+    :root {
+      --bg: #120d26;
+      --card: #1b153a;
+      --border: rgba(139, 115, 255, 0.35);
+      --text: #ece8ff;
+      --muted: #b3a8e6;
+      --accent: #3ce8ff;
+      --purple: #b65cff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #23194d 0%, var(--bg) 65%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0; font-size: 1.6rem; color: #fff; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: #120d26;
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, #7a3fd1, var(--purple));
+      color: #fff;
+    }
+    h2 { color: var(--accent); font-size: 1.15rem; margin-top: 24px; }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; }
+    .hidden { display: none; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>PRISM — Bufferock Studio</h1>
+        <div class="meta">Bundle / Package ID: <code>com.bufferockstudio.prism</code></div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">Türkçe (KVKK)</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English (Privacy)</button>
+      </div>
+    </header>
+
+    <section id="content-tr">
+      <h2>Gizlilik Politikası ve KVKK Aydınlatma Metni</h2>
+      <p><strong>Son Güncelleme:</strong> 9 Aralık 2026</p>
+      <p><strong>Veri Sorumlusu:</strong> Bufferock Studio (<code>support@bufferockstudio.com</code>)</p>
+      <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") ve Avrupa Birliği Genel Veri Koruma Tüzüğü ("GDPR") kapsamında, <strong>PRISM</strong> mobil oyununu kullanan oyuncuların bilgilendirilmesi amacıyla hazırlanmıştır.</p>
+
+      <h2>1. Doğrudan Toplamadığımız Veriler &amp; Yerel Kayıt</h2>
+      <p>PRISM üyelik, hesap oluşturma veya oturum açma gerektirmez. Bufferock Studio kendi sunucularında ad, e-posta, telefon veya oyun içi ilerleme verisi toplamaz ve saklamaz. Seviye ilerlemeniz, yıldızlarınız ve ayarlarınız yalnızca kendi cihazınızda yerel olarak saklanır.</p>
+
+      <h2>2. Üçüncü Taraf Hizmetler (Reklamlar)</h2>
+      <ul>
+        <li><strong>Google AdMob (Reklamlar):</strong> PRISM tamamen ücretsiz ve reklam destekli bir oyundur. Ödüllü, geçiş ve uygulama açılış (App Open) reklamlarının sunulması, sıklık kontrolü ve sahteciliğin önlenmesi amacıyla Google AdMob SDK'sı; cihaz/reklam kimliği (iOS'ta yalnızca izninizle IDFA, Android'de Advertising ID), IP adresine dayalı yaklaşık konum (ülke/şehir) ve temel reklam etkileşim/teşhis verilerini işleyebilir. Detaylar: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a>.</li>
+      </ul>
+
+      <h2>3. İzinler ve Reklam Tercihleri (ATT / GDPR / KVKK)</h2>
+      <ul>
+        <li><strong>iOS (App Tracking Transparency):</strong> Uygulama ilk açıldığında veya reklam öncesinde sizden izleme izni istenir. İzni reddetmeniz oyunun oynanmasını engellemez; yalnızca kişiselleştirilmemiş reklamlar sunulur.</li>
+        <li><strong>Android &amp; EEA/UK:</strong> Rıza formunu uygulama içi <em>Ayarlar → Reklam Tercihleri</em> veya cihazınızın Reklam Kimliği ayarları üzerinden dilediğiniz zaman güncelleyebilirsiniz.</li>
+      </ul>
+
+      <h2>4. Çocukların Gizliliği</h2>
+      <p>PRISM 13 yaş altındaki çocuklardan bilerek kişisel veri toplamaz.</p>
+
+      <h2>5. KVKK Madde 11 Kapsamındaki Haklarınız</h2>
+      <p>KVKK'nın 11. maddesi uyarınca kişisel verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme ve düzeltme/silme talepleriniz için <a href="mailto:support@bufferockstudio.com">support@bufferockstudio.com</a> adresinden bizimle iletişime geçebilirsiniz.</p>
+    </section>
+
+    <section id="content-en" class="hidden">
+      <h2>Privacy Policy</h2>
+      <p><strong>Last Updated:</strong> December 9, 2026</p>
+      <p><strong>Data Controller:</strong> Bufferock Studio (<code>support@bufferockstudio.com</code>)</p>
+      <p>This Privacy Policy explains how <strong>Bufferock Studio</strong> handles information when you play <strong>PRISM</strong> (<code>com.bufferockstudio.prism</code>).</p>
+
+      <h2>1. Data We Do Not Collect &amp; Local Storage</h2>
+      <p>PRISM does not require registration, login, or an account. Bufferock Studio does not collect or store your name, email address, or gameplay progress on external servers. Your level progress, stars, and audio/language settings remain stored locally on your device.</p>
+
+      <h2>2. Third-Party Services (Advertising)</h2>
+      <ul>
+        <li><strong>Google AdMob:</strong> PRISM is 100% free and ad-supported. To display rewarded, interstitial, and app-open ads, prevent fraud, and measure ad performance, Google AdMob may process your device advertising identifier (IDFA on iOS only with your permission, or Android Advertising ID), approximate location derived from IP address, and basic ad diagnostic/interaction events. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
+      </ul>
+
+      <h2>3. Tracking Controls &amp; Ad Preferences (ATT / GDPR)</h2>
+      <ul>
+        <li><strong>iOS (ATT):</strong> You can allow or deny tracking via Apple's App Tracking Transparency prompt or later in iOS Settings. Declining still allows full gameplay with non-personalized ads.</li>
+        <li><strong>Ad Preferences:</strong> Where applicable (EEA/UK), you can update consent choices via <em>Settings → Ad Preferences</em> in-app or your device's privacy settings.</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>PRISM does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+      <h2>5. Contact &amp; Support</h2>
+      <p>For privacy inquiries, GDPR/KVKK requests, or game support, contact <a href="mailto:support@bufferockstudio.com">support@bufferockstudio.com</a>.</p>
+    </section>
+
+    <footer>
+      © 2026 Bufferock Studio — PRISM (com.bufferockstudio.prism) ·
+      <a href="https://bufferockstudio.com">Ana Sayfa / Home</a>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var tr = document.getElementById('content-tr');
+      var en = document.getElementById('content-en');
+      var bTr = document.getElementById('btn-tr');
+      var bEn = document.getElementById('btn-en');
+      if (lang === 'en') {
+        tr.classList.add('hidden');
+        en.classList.remove('hidden');
+        bTr.classList.remove('active');
+        bEn.classList.add('active');
+      } else {
+        en.classList.add('hidden');
+        tr.classList.remove('hidden');
+        bEn.classList.remove('active');
+        bTr.classList.add('active');
+      }
+    }
+  </script>
+</body>
+</html>
